@@ -1,9 +1,0 @@
-<form [formGroup]="myForm" (ngSubmit)="onSubmit()">
-    <label for="username"> userbane:</label>
-    <input id="username" formControlName = "username">
-    <div *ngIf="myForm.get('username')?.hasError('usernameTaken')">
-        Username is already taken.
-    </div>
-    <button type="submit" [disabled]="myForm.invalid">Submit</button>
-
-</form>
