@@ -1,0 +1,41 @@
+<div class="container">
+    <form [formGroup]="profileForm" (ngSubmit)="onSubmit()">
+      <!-- 预定义的控件 -->
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input id="name" class="form-control" formControlName="name" >
+        <div *ngIf="profileForm.get('name')?.invalid && profileForm.get('name')?.touched" class="text-danger">
+          <small *ngIf="profileForm.get('name')?.errors?.['required']">Name is required.</small>
+        </div>
+      </div>
+  
+      <div class="form-group">
+        <label for="age">Age</label>
+        <input id="age" type="number" class="form-control" formControlName="age">
+        <div *ngIf="profileForm.get('age')?.invalid && profileForm.get('age')?.touched" class="text-danger">
+          <small *ngIf="profileForm.get('age')?.errors?.['required']">Age is required.</small>
+          <small *ngIf="profileForm.get('age')?.errors?.['min']">You must be at least 18 years old.</small>
+        </div>
+      </div>
+  
+      <!-- 动态添加的控件 -->
+      <div *ngFor="let controlName of profileForm.controls | keyvalue">
+        <div class="form-group" *ngIf="controlName.key !== 'name' && controlName.key !== 'age'">
+          <label>{{ controlName.key }}</label>
+          <input [formControlName]="controlName.key" class="form-control">
+          <button type="button" class="btn btn-danger" (click)="removeControl(controlName.key)">Remove</button>
+        </div>
+      </div>
+  
+      <button type="button" class="btn btn-secondary" (click)="addControl('newField')">Add New Field</button>
+      <button type="submit" class="btn btn-primary" [disabled]="profileForm.invalid">Submit</button><br/>
+     
+    </form>
+  <br/>
+    <input id="testngnamechange"   [(ngModel)]="testngnamechange"  (ngModelChange)="onNameChange($event)">
+    <div *ngIf="profileForm.valid">
+      <h3>表单有效！</h3>
+      <pre>{{ profileForm.value | json }}</pre>
+    </div>
+  </div>
+  

@@ -1,0 +1,10 @@
+<p id="myServiceDiv" #ViewChildValue >my-service works!</p>
+<button id="serviceButton" (click)="showMessageByViewChild()">Get Service Message</button><br><br>
+
+<p id="myServiceDiv1" #PElement >my-service workPElemens!</p>
+<button id="serviceButton1" (click)="showMessageByVariable( PElement)">Get Service Message</button>
+
+
+
+<p id="myServiceDiv2" #PElement >{{strMessage}}</p>
+<button id="serviceButton2" (click)="showMessage()">Get Service Message</button>

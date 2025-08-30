@@ -1,0 +1,16 @@
+<ng-container *ngIf = "showHeader">
+    <ng-content select="[header]"></ng-content>
+</ng-container>
+
+<ng-container *ngIf = "showBody">
+    <ng-content select="[body]"></ng-content>
+</ng-container>
+<ng-container *ngIf = "showFooter" >
+    <ng-content select="[footer]"></ng-content>
+</ng-container>
+
+<ng-template #default>
+    <p>No content available</p>
+</ng-template>
+
+

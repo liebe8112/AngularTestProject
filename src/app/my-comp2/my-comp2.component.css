@@ -1,0 +1,15 @@
+.myCompCss{
+    margin-top:20px;
+}
+
+.myCompCss input{
+    margin-top: 20px;
+}
+
+.myCompCss button{
+    margin-top: 10px;
+   
+    display: block;
+    margin-left: 30%;
+}
+

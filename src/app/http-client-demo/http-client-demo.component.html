@@ -1,0 +1,15 @@
+<p>new Http client Test:</p>
+<br />
+
+<br /><br />
+<ul>
+  <li *ngFor="let item of list">{{item.name}} -- {{item.product_url}}</li>
+</ul>
+<br /><br />
+<div id="showErrorDiv">Error :</div>
+
+<button (click)="getData()">Get Data by Http:</button>
+
+<button (click)="getDataByObserable()">
+  Get Data by Http return Observable
+</button>
