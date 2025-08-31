@@ -11,6 +11,11 @@
   </app-auth-interceptor>
 </div>
 
+<div class="BlockDisplay" [testHighlightColor] = " 'blue' "  Hostlistener  >
+  <p >鼠标移到我这里会高亮</p>
+</div>
+
+
 
 <div class="BlockDisplay">
 <app-highlight-component (mouseenter)="Test.onmouseenter()" 
@@ -20,7 +25,15 @@
 
 </div>
 
+<div class="BlockDisplay">
+  <app-log-service-self-optional #allLOgService (click)="allLOgService.onClick($event)" ></app-log-service-self-optional>
+</div>
 
+<div class="BlockDisplay">
+<app-animations>
+
+</app-animations>
+</div>
 
 
 

@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { HostListenerComponent } from './host-listener-component';
+import { LogServiceSelfOptional } from './log-service-self-optional';
 
-describe('HostListenerComponent', () => {
-  let component: HostListenerComponent;
-  let fixture: ComponentFixture<HostListenerComponent>;
+describe('LogServiceSelfOptional', () => {
+  let component: LogServiceSelfOptional;
+  let fixture: ComponentFixture<LogServiceSelfOptional>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [HostListenerComponent]
+      imports: [LogServiceSelfOptional]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(HostListenerComponent);
+    fixture = TestBed.createComponent(LogServiceSelfOptional);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
