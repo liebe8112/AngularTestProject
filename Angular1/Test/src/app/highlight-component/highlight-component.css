@@ -1,0 +1,11 @@
+  :host {
+      display: block;
+      padding: 10px;
+      border: 1px solid gray;
+      transition: background-color 0.3s;
+      cursor: pointer;
+    }
+
+    p{
+        color: green;
+    }

@@ -1,10 +1,5 @@
 
-<html>
- <head>
-  <link rel="stylesheet" href="app.css">
-</head>
-
-<body>
+<link rel="stylesheet" href="app.css">
   <h1>Das ist Angular Online Testen</h1>
 
 
@@ -15,6 +10,19 @@
    
   </app-auth-interceptor>
 </div>
+
+
+<div class="BlockDisplay">
+<app-highlight-component (mouseenter)="Test.onmouseenter()" 
+               (mouseleave)="Test.onmouseleave()" 
+               #Test>
+</app-highlight-component>
+
+</div>
+
+
+
+
 
 
 <div class="BlockDisplay">
@@ -180,6 +188,3 @@
 
 
 <router-outlet />
-
-</body>
-</html>
