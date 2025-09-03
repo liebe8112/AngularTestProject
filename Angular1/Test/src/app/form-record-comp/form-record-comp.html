@@ -1,0 +1,12 @@
+<form [formGroup]="userForm" (ngSubmit)="submit()">
+  <div *ngFor="let key of formKeys" style="margin-bottom: 10px;">
+    <label>{{ key }}:</label>
+    <input type="text" [formControlName]="key" />
+  </div>
+
+  <button type="button" (click)="addField()">添加字段</button>
+  <button type="submit">提交</button>
+</form>
+
+<h3>当前表单值:</h3>
+<pre>{{ userForm.value | json }}</pre>

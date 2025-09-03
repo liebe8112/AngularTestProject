@@ -1,0 +1,9 @@
+   <h2>ngAfterContentChecked + ContentChild 示例</h2>
+
+    <input type="text" [(ngModel)]="parentText" placeholder="输入内容" />
+    <button (click)="changeText()">修改投影内容</button>
+
+    <app-content-check>
+      <div card-title #projected>{{ parentText }}</div>
+      <div card-body>这是卡片正文</div>
+    </app-content-check>

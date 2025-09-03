@@ -2,6 +2,32 @@
 <link rel="stylesheet" href="app.css">
   <h1>Das ist Angular Online Testen</h1>
 
+    <div class="BlockDisplay">
+  <app-out-put-comp2>Test</app-out-put-comp2>
+</div>
+
+    <div class="BlockDisplay">
+  <app-output-comp>Test</app-output-comp>
+</div>
+
+ 
+
+  
+  <div class="BlockDisplay">
+  <app-ng-do-check-on-changes-comp>Test</app-ng-do-check-on-changes-comp>
+</div>
+
+
+  <div class="BlockDisplay">
+  <app-ng-on-init-on-destroy-comp>Test</app-ng-on-init-on-destroy-comp>
+</div>
+
+
+
+<div class="BlockDisplay">
+  <app-ng-after-view-init-comp>Test</app-ng-after-view-init-comp>
+</div>
+
 
 
 
@@ -35,6 +61,76 @@
 </app-animations>
 </div>
 
+<div class="BlockDisplay">
+<app-async-pipe-komponent>
+</app-async-pipe-komponent>
+</div>
+
+<div class="BlockDisplay" >
+  <div app-attribute-selector-comp>
+ das ist attribute selector component test!
+  </div>
+ 
+</div>
+
+<div class="BlockDisplay">
+<app-change-detector-ref-comp>
+</app-change-detector-ref-comp>
+</div>
+
+<div class="BlockDisplay">
+ <hello-element name="Angular User"></hello-element>
+</div>
+
+<div class="BlockDisplay">
+ <app-provide-token-comp></app-provide-token-comp>
+</div>
+
+<div class="BlockDisplay">
+ <app-form-array-comp></app-form-array-comp>
+</div>
+
+<div class="BlockDisplay">
+ <app-form-group-comp></app-form-group-comp>
+</div>
+
+
+
+<div class="BlockDisplay">
+ <app-form-record-comp> </app-form-record-comp>
+</div>
+
+
+
+<div class="BlockDisplay" >
+<h2>HostDirectives 示例</h2>
+
+<!-- 默认颜色 lightgreen -->
+<app-highlight-directive-comp  ></app-highlight-directive-comp>
+
+<!-- 通过绑定 color 改变颜色 -->
+<app-highlight-directive-comp [color]="'pink'"  ></app-highlight-directive-comp>
+</div>
+
+<div class="BlockDisplay">
+ <app-input-setter-getter-comp [name]="'   Alice   '" [age]="25"> </app-input-setter-getter-comp>
+</div>
+
+<div class="BlockDisplay">
+  <app-ng-content-multi-comp [editableText]="'初始值'">
+    <div card-title>card-title 卡片标题</div>
+    <div card-body> card-body 卡片正文内容</div>
+    <div card-footer>card-footer 卡片页脚</div>
+  </app-ng-content-multi-comp>
+</div>
+
+<div class="BlockDisplay">
+ <app-ng-after-content-checked-comp> </app-ng-after-content-checked-comp>
+</div>
+
+<div class="BlockDisplay">
+ <app-ng-ater-content-init-comp> </app-ng-ater-content-init-comp>
+</div>
 
 
 

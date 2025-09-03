@@ -1,0 +1,39 @@
+<form [formGroup]="userForm" (ngSubmit)="onSubmit()">
+  <!-- name -->
+  <label>
+    Name:
+    <input formControlName="name" />
+  </label>
+  <div *ngIf="userForm.controls.name.errors?.['required']">
+    名字是必填的
+  </div>
+  <div *ngIf="userForm.controls.name.errors?.['minlength']">
+    名字至少 3 个字符
+  </div>
+
+  <!-- email -->
+  <label>
+    Email:
+    <input formControlName="email" type="email" />
+  </label>
+  <div *ngIf="userForm.controls.email.errors?.['required']">
+    邮箱是必填的
+  </div>
+  <div *ngIf="userForm.controls.email.errors?.['email']">
+    邮箱格式不正确
+  </div>
+
+  <!-- age -->
+  <label>
+    Age:
+    <input formControlName="age" type="number" />
+  </label>
+  <div *ngIf="userForm.controls.age.errors?.['required']">
+    年龄是必填的
+  </div>
+  <div *ngIf="userForm.controls.age.errors?.['min']">
+    年龄必须 ≥ 18
+  </div>
+
+  <button type="submit" [disabled]="userForm.invalid">提交</button>
+</form>

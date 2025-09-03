@@ -1,0 +1,5 @@
+
+   <h1>父组件</h1>
+    <p>收到子组件消息: {{ message }}</p>
+    <!-- 通过 outputs 动态事件绑定 -->
+    <app-child (notify)="onChildNotify($event)"></app-child>

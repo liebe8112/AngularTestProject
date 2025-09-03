@@ -1,0 +1,23 @@
+<form [formGroup]="myForm" (ngSubmit)="submit()">
+  <label>
+    姓名:
+    <input formControlName="name" placeholder="请输入姓名" />
+  </label>
+
+  <div formArrayName="skills">
+    <div *ngFor="let skill of skills.controls; let i = index" [formGroupName]="i" style="margin-top:10px; border:1px solid #ccc; padding:10px;">
+      <label>
+        技能名称:
+        <input formControlName="skillName" placeholder="技能名称" /><br/>
+      </label>
+      <label>
+        等级:
+        <input formControlName="level" placeholder="等级" />
+      </label>
+      <button type="button" (click)="removeSkill(i)">删除技能</button>
+    </div>
+  </div>
+
+  <button type="button" (click)="addSkill()">添加技能</button>
+  <button type="submit">提交</button>
+</form>

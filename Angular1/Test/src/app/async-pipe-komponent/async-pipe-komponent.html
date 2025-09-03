@@ -1,0 +1,12 @@
+<!-- 使用 async as 局部变量 data -->
+<div *ngIf="users$ | async as users; else loading">
+  <ul>
+    <li *ngFor="let user of users">
+      {{ user.name }} ({{ user.email }})
+    </li>
+  </ul>
+</div>
+
+<ng-template #loading>
+  <p>加载中...</p>
+</ng-template>

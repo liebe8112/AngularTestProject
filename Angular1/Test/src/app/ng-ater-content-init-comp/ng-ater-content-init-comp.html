@@ -1,0 +1,9 @@
+   <h2>ngAfterContentInit 示例</h2>
+
+    <app-content-init>
+      <div card-title #projected>{{ parentText }}</div>
+      <div card-body>这是卡片正文</div>
+    </app-content-init>
+
+    <input type="text" [(ngModel)]="parentText" placeholder="修改父组件文本" />
+    <p>父组件文本: {{ parentText }}</p>
